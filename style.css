@@ -1,0 +1,29 @@
+html {
+    background-color: #FFF3E7;
+}
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color:blueviolet;
+}
+
+.lastp {
+    font-size: 30px;
+    color: #EC5F0A;
+}
+.firstp {
+    font-size: 30px;
+}
+
+.secondp {
+    font-size: 20px;
+}
+
+div {
+    margin: 50px;
+    display: inline-block;
+}
+
+a {
+    font-size: 20px;
+}
